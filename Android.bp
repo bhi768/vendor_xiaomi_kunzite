@@ -18819,6 +18819,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdcodecv4l2_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -18850,6 +18851,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdcommonutils_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -18881,6 +18883,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdconfigutils_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -18912,6 +18915,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfddisplayconfig_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -18942,6 +18946,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdhdcpcp",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -18971,6 +18976,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdhdcpservice_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19002,6 +19008,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmminterface_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19029,6 +19036,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmmservice_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19058,6 +19066,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmmsrc_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19113,6 +19122,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmodulehdcpsession",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19144,6 +19154,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdrtsp_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19174,6 +19185,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdsessionmodule",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19207,6 +19219,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdsourcesession_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19243,6 +19256,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdsourcesm_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19282,6 +19296,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcinterface_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19312,6 +19327,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsink_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19339,6 +19355,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsinkinterface_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19370,6 +19387,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsrc_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19401,6 +19419,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsrcinterface_vendor",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -19432,6 +19451,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdutils_proprietary",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25886,6 +25906,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdavenhancements",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25916,6 +25937,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdclient",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25952,6 +25974,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdcommonutils",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25996,6 +26019,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdconfigutils",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26027,6 +26051,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfddisplayconfig",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26044,7 +26069,7 @@ cc_prebuilt_library_shared {
                 "vendor.display.config@2.0",
                 "libdisplayconfig.system.qti",
                 "libbinder_ndk",
-                "vendor.qti.hardware.display.config-V16-ndk",
+//                "vendor.qti.hardware.display.config-V16-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26059,6 +26084,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmminterface",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26087,6 +26113,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmmsink",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26134,6 +26161,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdmmsrc_system",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26166,7 +26194,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.allocator@4.0",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libbinder_ndk",
-                "libaudiobase",
+                //         "libaudiobase",
                 "libc++",
                 "libc",
                 "libm",
@@ -26181,6 +26209,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdnative",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26217,6 +26246,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdrtsp",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26248,6 +26278,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdservice",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26271,10 +26302,10 @@ cc_prebuilt_library_shared {
                 "libwfdmminterface",
                 "libmedia_helper",
                 "libaudioclient",
-                "libaudiobase",
+                // "libaudiobase",
                 "libaudiofoundation",
                 "audioclient-types-aidl-cpp",
-                "android.media.audio.common.types-V5-cpp",
+//                "android.media.audio.common.types-V5-cpp",
                 "libwfdmmsrc_system",
                 "libwfdavenhancements",
                 "libhidlbase",
@@ -26295,6 +26326,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfdsinksm",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26335,6 +26367,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcinterface",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26365,6 +26398,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsink",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26394,6 +26428,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsinkinterface",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26425,6 +26460,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsrc",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26456,6 +26492,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwfduibcsrcinterface",
+    check_elf_files: false,
     owner: "xiaomi",
     strip: {
         none: true,

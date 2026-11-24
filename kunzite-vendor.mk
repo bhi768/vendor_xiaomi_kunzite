@@ -1734,7 +1734,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.wifi.supplicant-V1-ndk \
     vendor.xiaomi.hw.touchfeature-V1-ndk \
     vendor.xiaomi.sensor.citsensorservice-V1-ndk \
-    xiaomi.system.hypsys.common-V1-ndk \
     vendor_lib_rfsa_adsp_capi_elus_rx_so \
     vendor_lib_rfsa_adsp_capi_elus_tx_so \
     vendor_lib_rfsa_adsp_libQnnHtpV73Skel_so \

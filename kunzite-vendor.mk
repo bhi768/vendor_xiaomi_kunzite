@@ -13,6 +13,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/kunzite/proprietary/odm/etc/init/init.boled.lightsensor.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.boled.lightsensor.rc \
     vendor/xiaomi/kunzite/proprietary/odm/etc/init/vendor.xiaomi.hardware.mlipay-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mlipay-service.rc \
     vendor/xiaomi/kunzite/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
+    vendor/xiaomi/kunzite/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
     vendor/xiaomi/kunzite/proprietary/odm/etc/mdss_dsi_p17_35_0F_0b_amoled_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_p17_35_0F_0b_amoled_dsc_vid_mi.xml \
     vendor/xiaomi/kunzite/proprietary/odm/etc/mdss_dsi_p17_41_02_0a_amoled_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_p17_41_02_0a_amoled_dsc_vid_mi.xml \
     vendor/xiaomi/kunzite/proprietary/odm/etc/mdss_dsi_p17_41_0F_0c_amoled_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_p17_41_0F_0c_amoled_dsc_vid_mi.xml \
@@ -1732,6 +1733,8 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.wifi.hostapd-V1-ndk \
     vendor.xiaomi.hardware.wifi.supplicant-V1-ndk \
     vendor.xiaomi.hw.touchfeature-V1-ndk \
+    vendor.xiaomi.sensor.citsensorservice-V1-ndk \
+    xiaomi.system.hypsys.common-V1-ndk \
     vendor_lib_rfsa_adsp_capi_elus_rx_so \
     vendor_lib_rfsa_adsp_capi_elus_tx_so \
     vendor_lib_rfsa_adsp_libQnnHtpV73Skel_so \
@@ -1795,6 +1798,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccvndhal_aidl-V1-ndk \
     fingerprint.fpc_fod.default \
     fingerprint.goodix_fod.default \
+    libclient2slpi.notifier \
     libgf_hal \
     libmlipay \
     libwvkeybox \
@@ -1878,6 +1882,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccsyshal_aidl-service.xml \
     manifest_vendor.xiaomi.hardware.mlipay.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
+    vendor.xiaomi.sensor.citsensorservice.aidl.xml \
     SoterProvisioningTool \
     adpl \
     adsprpcd \
@@ -1988,6 +1993,7 @@ PRODUCT_PACKAGES += \
     qccsyshal_aidl-service \
     wfdservice64 \
     vendor.xiaomi.hw.touchfeature-service \
+    vendor.xiaomi.sensor.citsensorservice.aidl \
     mlipayd
 
 PRODUCT_PACKAGES += \

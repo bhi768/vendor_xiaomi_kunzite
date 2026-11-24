@@ -674,6 +674,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/kunzite/proprietary/vendor/etc/sixth_param/sixth_param_boost1.txt:$(TARGET_COPY_OUT_VENDOR)/etc/sixth_param/sixth_param_boost1.txt \
     vendor/xiaomi/kunzite/proprietary/vendor/etc/sixth_param/sixth_param_boost2.txt:$(TARGET_COPY_OUT_VENDOR)/etc/sixth_param/sixth_param_boost2.txt \
     vendor/xiaomi/kunzite/proprietary/vendor/etc/sixth_wrapper_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sixth_wrapper_cfg.xml \
+    vendor/xiaomi/kunzite/proprietary/vendor/etc/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
     vendor/xiaomi/kunzite/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
     vendor/xiaomi/kunzite/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
     vendor/xiaomi/kunzite/proprietary/vendor/etc/sysconfig/cacert-oem-defined-uids.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/cacert-oem-defined-uids.xml \
@@ -1207,6 +1208,7 @@ PRODUCT_PACKAGES += \
     libcodec2_soft_ac4dec \
     libcodec2_soft_ddpdec \
     libcodec2_store_dolby \
+    libcolor-default \
     libcom.qti.chinodeutils \
     libcom.xiaomi.metadatautils \
     libcom.xiaomi.pluginutils \
@@ -1587,7 +1589,6 @@ PRODUCT_PACKAGES += \
     tms-cos-dl-common \
     tms-cos-dl-ree \
     tms-utils \
-    vendor.display.postproc@1.0 \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
     vendor.libdpmctmgr \
@@ -1796,7 +1797,10 @@ PRODUCT_PACKAGES += \
     fingerprint.fpc_fod.default \
     fingerprint.goodix_fod.default \
     libclient2slpi.notifier \
+    libeyecare \
     libgf_hal \
+    libmi-stc-HW-modulate \
+    libmiXmlParser \
     libmlipay \
     libwvkeybox \
     sensors.ultrasoundproximity \
